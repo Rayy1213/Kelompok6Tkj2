@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Profil Diri - TKJ</title>
+    <style>
+        /* --- PENGATURAN DASAR (WARNA & FONTS) --- */
+        :root {
+            --warna-utama: #2c3e50; /* Biru Tua (Professional) */
+            --warna-secondary: #3498db; /* Biru Muda (Aksen) */
+            --warna-background: #ecf0f1; /* Abu-abu Muda */
+            --warna-text: #333;
+            --warna-white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--warna-background);
+            color: var(--warna-text);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* --- HEADER & NAVIGASI --- */
+        header {
+            background-color: var(--warna-utama);
+            color: var(--warna-white);
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        h2 {
+            color: var(--warna-utama);
+            border-bottom: 2px solid var(--warna-secondary);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        nav {
+            background-color: var(--warna-secondary);
+            padding: 10px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: var(--warna-white);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            color: var(--warna-utama);
+        }
+
+        /* --- KONTEN UTAMA (LAYOUT) --- */
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        .kartu {
+            background-color: var(--warna-white);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        /* --- FOTO PROFIL --- */
+        .profile-section {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .foto-profil {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border: 4px solid var(--warna-secondary);
+            border-radius: 50%; /* Bentuk Lingkaran */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .intro-text {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        /* --- TABEL BIODATA --- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: var(--warna-secondary);
+            color: var(--warna-white);
+            width: 30%;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        /* --- LIST HOBI & CITA-CITA --- */
+        .hobi-list, .cita-list {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .hobi-list li, .cita-list li {
+            background: #eaf2f8;
+            margin: 5px 0;
+            padding: 10px;
+            border-left: 5px solid var(--warna-secondary);
+            border-radius: 4px;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--warna-utama);
+            color: var(--warna-white);
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        /* Responsive Mobile */
+        @media (max-width: 600px) {
+            .profile-section {
+                flex-direction: column;
+                text-align: center;
+            }
+            th, td {
+                display: block;
+                width: 100%;
+            }
+            th {
+                background-color: transparent;
+                color: var(--warna-secondary);
+                padding-bottom: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Bagian Atas -->
+    <header>
+        <h1>Situs Portofolio TKJ</h1>
+        <p>Siswa Teknik Komputer dan Jaringan</p>
+    </header>
+
+    <!-- Menu Navigasi -->
+    <nav>
+        <a href="#profil">Profil</a>
+        <a href="#biodata">Biodata</a>
+        <a href="#hobi">Hobi & Cita-Cita</a>
+    </nav>
+
+    <div class="container">
+        
+        <!-- Bagian Foto Profil & Perkenalan -->
+        <section id="profil" class="kartu">
+            <h2>Profil Saya</h2>
+            <div class="profile-section">
+                 <!-- GANTI SUMBER GAMBAR DI BAWAH INI DENGAN FILE FOTO KALIAN (contoh: foto.jpg) -->
+                
+           
+                <img src="https://via.placeholder.com/200" alt="Foto Profil" class="foto-profil">
+                
+                <div class="intro-text">
+                    <h3>Halo, Saya Sandi al buqhori</h3>
+                    <p>Saya adalah siswa kelas <strong>10 TKJ</strong> di SMKS PGRI 11 CILEDUG. Saya sedang belajar menjadi teknisi komputer yang handal. Website ini berisi informasi tentang saya.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Tabel Biodata -->
+        <section id="biodata" class="kartu">
+            <h2>Biodata Diri</h2>
+            <table>
+                <tr>
+                    <th>Nama Lengkap</th>
+                    <td>sandi al buqhori</td>
+                </tr>
+                <tr>
+                    <th>Tanggal Lahir</th>
+                    <td>15 januari 2009</td>
+                </tr>
+                <tr>
+                    <th>Alamat</th>
+                    <td>Jl. Moh Ilyass, Kampung Baru RT 03/04,Ciledug, Kota Tangerang, Banten</td>
+                </tr>
+                <tr>
+                    <th>Sekolah</th>
+                    <td>SMKS PGRI 11 CILEDUG</td>
+                </tr>
+                <tr>
+                    <th>Kelas</th>
+                    <td>X TKJ</td>
+                </tr>
+                <tr>
+                    <th>No. HP</th>
+                    <td>+62 881-0258-56557</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Bagian Hobi dan Cita-Cita -->
+        <section id="hobi" class="kartu">
+            <h2>Hobi dan Cita-Cita</h2>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 250px;">
+                    <h3>Hobi Saya:</h3>
+                    <ul class="hobi-list">
+                        <li>1.main game</li>
+                        <li>2.editing vidio</li>
+                        <li>3.Belajar fiber optik dan telekomunikasi</li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 250px;">
+                    <h3>Cita-Cita:</h3>
+                    <ul class="cita-list">
+                        <li><strong>utama:</strong> Menjadi Network Engineer Profissional</li>
+                        <li><strong>Sampingan:</strong> Membangun Startup Tech</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer / Bagian Bawah -->
+    <footer>
+        <p>&copy; 2026 Portofolio TKJ. Dibuat untuk memenuhi tugas Praktek TKJ.</p>
+    </footer>
+
+</body>
+  </html>
